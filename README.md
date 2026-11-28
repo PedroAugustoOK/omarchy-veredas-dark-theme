@@ -1,28 +1,51 @@
 # Veredas Dark
 
-A quiet dark Omarchy theme with deep green-tinted surfaces, soft sage greens and natural accents.
+Um tema escuro para Omarchy inspirado no Veredas, com verdes discretos e superfícies profundas.
 
-![Veredas Dark palette](palette.png)
+![Amostra da paleta do tema Veredas Dark](palette.png)
 
-Part of a pair with [Veredas](https://github.com/PedroAugustoOK/omarchy-veredas-theme).
+*A imagem acima é uma peça de apresentação, não uma captura da área de trabalho.*
 
-## Install
+Conheça também a versão complementar: [Veredas](https://github.com/PedroAugustoOK/omarchy-veredas-theme).
+
+## Instalação
+
+No terminal, execute:
 
 ```bash
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-veredas-dark-theme
 ```
 
-This installs and applies the theme. To apply it later, run `omarchy theme set veredas-dark`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
+O comando instala e aplica o tema. Para aplicá-lo novamente depois:
 
-## What's included
+```bash
+omarchy theme set veredas-dark
+```
 
-- `colors.toml` defines the palette; Omarchy generates application configurations from it.
-- `backgrounds/` contains three wallpapers.
-- `icons.theme` selects `Yaru-sage-dark`, if that icon theme is installed.
-- `unlock.png` contains artwork for compatible lock screens. The unlock artwork is adapted from [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
+Para alternar entre os três wallpapers incluídos:
 
-Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
+```bash
+omarchy theme bg next
+```
+ O primeiro wallpaper é a imagem com o detalhe dourado.
+## Paleta
 
-## License
+| Elemento | Cor |
+|---|---|
+| Fundo | `#171C18` |
+| Texto | `#DCE6D8` |
+| Destaque | `#91B77D` |
+| Seleção | `#3A5039` |
 
-See [LICENSE](LICENSE) for the theme. The included wallpapers have separate rights that remain with their respective owners.
+## Arquivos e compatibilidade
+
+- `colors.toml`: paleta usada pelo Omarchy para gerar as configurações dos aplicativos.
+- `backgrounds/`: três wallpapers do tema.
+- `icons.theme`: seleciona `Yaru-sage-dark`, quando esse conjunto de ícones está instalado.
+- `unlock.png`: arte para telas de bloqueio compatíveis. A arte de desbloqueio foi adaptada do tema [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
+
+A tela de bloqueio varia conforme a versão do Omarchy. Em versões que usam o wallpaper desfocado, `unlock.png` não é exibido automaticamente. A imagem `preview-unlock.png`, quando presente, mostra uma versão anterior da tela de bloqueio.
+
+## Licença
+
+O tema está disponível sob a [licença MIT](LICENSE). Os wallpapers incluídos podem ter direitos próprios, que permanecem com seus respectivos titulares.
