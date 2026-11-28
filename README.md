@@ -44,7 +44,7 @@ omarchy theme bg next
 - `icons.theme`: seleciona `Yaru-sage-dark`, quando esse conjunto de ícones está instalado.
 - `unlock.png`: arte para telas de bloqueio compatíveis. A arte de desbloqueio foi adaptada do tema [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
 
-A tela de bloqueio varia conforme a versão do Omarchy. Em versões que usam o wallpaper desfocado, `unlock.png` não é exibido automaticamente. A imagem `preview-unlock.png`, quando presente, mostra uma versão anterior da tela de bloqueio.
+A prévia `preview-unlock.png` permite selecionar a arte para a tela de desbloqueio do disco durante a inicialização (Plymouth). A tela de bloqueio da sessão é independente: em versões que usam o wallpaper desfocado, `unlock.png` não é exibido automaticamente.
 
 ## Licença
 
