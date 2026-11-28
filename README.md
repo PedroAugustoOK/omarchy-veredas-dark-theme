@@ -12,7 +12,7 @@ omarchy theme install https://github.com/PedroAugustoOK/omarchy-veredas-dark-the
 
 Omarchy installs and applies the theme. To apply it again later, run `omarchy theme set veredas-dark`. Cycle through the three included wallpapers with `omarchy theme bg next`; the artwork with the golden halo is the first wallpaper.
 
-The theme uses the `Yaru-sage-dark` icon theme, if installed. Its palette is defined in `colors.toml`; Omarchy generates the application configurations from it. The unlock artwork is adapted from the [Lula theme](https://github.com/PedroAugustoOK/omarchy-lula-theme).
+The theme uses the `Yaru-sage-dark` icon theme, if installed. Its palette is defined in `colors.toml`; Omarchy generates the application configurations from it. The included `unlock.png` is adapted from the [Lula theme](https://github.com/PedroAugustoOK/omarchy-lula-theme). Some Omarchy versions use a blurred wallpaper on the lock screen instead and do not display this artwork.
 
 ## License
 
