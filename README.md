@@ -1,8 +1,10 @@
 # Veredas Dark
 
-A quiet dark Omarchy theme inspired by the sage greens of [Veredas](https://github.com/PedroAugustoOK/omarchy-veredas-theme), with deep green-tinted surfaces and soft natural accents.
+A quiet dark Omarchy theme with deep green-tinted surfaces, soft sage greens and natural accents.
 
 ![Veredas Dark palette](palette.png)
+
+Part of a pair with [Veredas](https://github.com/PedroAugustoOK/omarchy-veredas-theme).
 
 ## Install
 
@@ -10,10 +12,17 @@ A quiet dark Omarchy theme inspired by the sage greens of [Veredas](https://gith
 omarchy theme install https://github.com/PedroAugustoOK/omarchy-veredas-dark-theme
 ```
 
-Omarchy installs and applies the theme. To apply it again later, run `omarchy theme set veredas-dark`. Cycle through the three included wallpapers with `omarchy theme bg next`; the artwork with the golden halo is the first wallpaper.
+This installs and applies the theme. To apply it later, run `omarchy theme set veredas-dark`. Use `omarchy theme bg next` to cycle through the three included wallpapers.
 
-The theme uses the `Yaru-sage-dark` icon theme, if installed. Its palette is defined in `colors.toml`; Omarchy generates the application configurations from it. The included `unlock.png` is adapted from the [Lula theme](https://github.com/PedroAugustoOK/omarchy-lula-theme). Some Omarchy versions use a blurred wallpaper on the lock screen instead and do not display this artwork.
+## What's included
+
+- `colors.toml` defines the palette; Omarchy generates application configurations from it.
+- `backgrounds/` contains three wallpapers.
+- `icons.theme` selects `Yaru-sage-dark`, if that icon theme is installed.
+- `unlock.png` contains artwork for compatible lock screens. The unlock artwork is adapted from [Lula](https://github.com/PedroAugustoOK/omarchy-lula-theme).
+
+Lock-screen behavior depends on the Omarchy version: current versions may use a blurred wallpaper and not display `unlock.png`. The bundled `preview-unlock.png`, when present, illustrates an older lock-screen layout.
 
 ## License
 
-See [LICENSE](LICENSE) for the theme. The included wallpapers are provided separately; their copyright and usage rights remain with their respective owners.
+See [LICENSE](LICENSE) for the theme. The included wallpapers have separate rights that remain with their respective owners.
