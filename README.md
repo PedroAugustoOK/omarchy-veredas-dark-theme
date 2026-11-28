@@ -2,9 +2,9 @@
 
 Um tema escuro para Omarchy inspirado no Veredas, com verdes discretos e superfícies profundas.
 
-![Amostra da paleta do tema Veredas Dark](palette.png)
+![Apresentação do tema Veredas Dark](preview.png)
 
-*A imagem acima é uma peça de apresentação, não uma captura da área de trabalho.*
+*Prévia ilustrativa com as cores e um wallpaper do tema.*
 
 Conheça também a versão complementar: [Veredas](https://github.com/PedroAugustoOK/omarchy-veredas-theme).
 
